@@ -1,5 +1,5 @@
 {% set name = "miepython" %}
-{% set version = "3.4.0" %}
+{% set version = "3.4.1" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/miepython-{{ version }}.tar.gz
-  sha256: d3dc949e61db12e7f61bbb27c1b9f08defebbf164871527d56c53f9a53857fff
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/miepython-{{ version }}.tar.gz
+  sha256: 26e2ff032ceb0e932e7c62a3c92ef6d5335bea2139c9ada21b8c7e75fe4ce81f
 
 build:
   noarch: python
